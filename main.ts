@@ -1,0 +1,1 @@
+F=require("fs"),({MAKEFUN_INPUT_DIR:i="/input",MAKEFUN_OUTPUT_DIR:o="/output"}=process.env),[f]=F.readdirSync(i);F.mkdirSync(o,{recursive:!0}),F.writeFileSync(o+"/"+f.slice(0,-2)+"out",F.readFileSync(i+"/"+f).map(b=>b^32*((f=b|32)>96&f<123)))
